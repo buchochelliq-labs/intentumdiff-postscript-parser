@@ -588,6 +588,12 @@ mod tests {
         ],
         grammar_id: "postscript",
         language_ids: ["postscript"],
+        samples: [
+            &PostScriptParser::example("postscript".to_string()).old,
+            &PostScriptParser::example("postscript".to_string()).new,
+        ],
+        exported_grammar_id: PostScriptParser::grammar_id,
+        exported_language_ids: PostScriptParser::language_ids,
     }
 
     const SAMPLE: &str = "%!PS-Adobe-3.0\n\
